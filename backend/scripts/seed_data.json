@@ -1,0 +1,49 @@
+{
+  "students": [
+    {"id": "s1", "name": "Alice Chen", "major": "Computer Science", "graduation_year": 2024},
+    {"id": "s2", "name": "Marcus Johnson", "major": "Data Science", "graduation_year": 2025}
+  ],
+  "skills": [
+    {"id": "sk1", "name": "Python", "category": "Programming"},
+    {"id": "sk2", "name": "React", "category": "Frontend"},
+    {"id": "sk3", "name": "Neo4j", "category": "Database"},
+    {"id": "sk4", "name": "Machine Learning", "category": "Data"},
+    {"id": "sk5", "name": "FastAPI", "category": "Backend"}
+  ],
+  "companies": [
+    {"id": "c1", "name": "DataFlow Analytics", "industry": "Technology"},
+    {"id": "c2", "name": "GraphTech Solutions", "industry": "Enterprise Software"}
+  ],
+  "jobs": [
+    {"id": "j1", "title": "Backend Engineer", "level": "Junior"},
+    {"id": "j2", "title": "Data Scientist", "level": "Mid"}
+  ],
+  "courses": [
+    {"id": "co1", "title": "Graph Databases for Beginners", "platform": "GraphAcademy", "url": "https://graphacademy.neo4j.com"},
+    {"id": "co2", "title": "Advanced Python APIs", "platform": "Coursera", "url": "https://coursera.org"}
+  ],
+  "relationships": {
+    "student_skills": [
+      {"student_id": "s1", "skill_id": "sk1"},
+      {"student_id": "s1", "skill_id": "sk2"},
+      {"student_id": "s1", "skill_id": "sk5"},
+      {"student_id": "s2", "skill_id": "sk1"},
+      {"student_id": "s2", "skill_id": "sk4"}
+    ],
+    "job_requires": [
+      {"job_id": "j1", "skill_id": "sk1"},
+      {"job_id": "j1", "skill_id": "sk5"},
+      {"job_id": "j1", "skill_id": "sk3"},
+      {"job_id": "j2", "skill_id": "sk1"},
+      {"job_id": "j2", "skill_id": "sk4"}
+    ],
+    "job_company": [
+      {"job_id": "j1", "company_id": "c2"},
+      {"job_id": "j2", "company_id": "c1"}
+    ],
+    "course_teaches": [
+      {"course_id": "co1", "skill_id": "sk3"},
+      {"course_id": "co2", "skill_id": "sk5"}
+    ]
+  }
+}
