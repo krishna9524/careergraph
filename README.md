@@ -722,4 +722,6 @@ uvicorn backend.app.main:app --reload --port 8000
 
 # 3. Run Frontend
 cd frontend
+
+
 npm run dev
